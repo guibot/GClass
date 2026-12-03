@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aulas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="dot"></span>aulas<span class="brand-sub">/ piaget</span></div>
+  <div class="spacer"></div>
+  <div id="saveStatus" class="save-status" title="Tudo é gravado em data/data.json">● guardado</div>
+</header>
+
+<div class="layout">
+  <nav class="side" id="side"></nav>
+
+  <main class="center">
+    <div class="panel-head" id="crumbs"></div>
+    <div class="center-body" id="view"></div>
+  </main>
+
+  <aside class="notes">
+    <div class="panel-head"><span>Bloco de notas</span><span class="muted mono" id="notesCount"></span></div>
+    <textarea id="notes" spellcheck="false" placeholder="Notas gerais, ideias, lembretes…"></textarea>
+  </aside>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

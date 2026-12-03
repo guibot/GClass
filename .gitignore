@@ -1,0 +1,10 @@
+# dados da app: notas, alunos, anexos, horário e backups
+data/
+
+# ficheiros carregados em Conteúdos
+documentos/
+
+# miniaturas geradas
+.cache/
+
+.DS_Store
